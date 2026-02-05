@@ -1,0 +1,40 @@
+.attribution { font-size: 12px; 
+               text-align: center; 
+}
+.attribution a { color: hsl(227, 80%, 69%); }
+body{
+    font-family: 'Outfit', sans-serif;
+    background-color: hsl(212, 45%, 89%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    flex-flow: column;
+    margin: 0;
+}
+h1{
+    font-size: 22px;
+    color: hsl(218, 44%, 22%);
+    margin-top: 24px;
+    margin-bottom: 16px;
+    padding: 0 24px;
+}
+
+p{
+    font-size: 14px;
+    color: hsl(209, 73%, 47%);
+    line-height: 1.5;
+    margin-bottom: 24px;
+}
+
+.card{
+    background-color: rgb(222, 227, 231);
+    border-radius: 16px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    width: 320px;
+    text-align: center;
+}
+.card img{
+    width: 100%;
+    border-radius: 10px;
+}
